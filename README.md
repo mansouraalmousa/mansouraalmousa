@@ -13,7 +13,7 @@ Web and Odoo developer who also builds VR, AR and games with Unity.
 - **[Bayan Space](https://space.btech.sa/):** booking website for renting a private office in Riyadh by the hour, day or month. I am the main contributor.
 
 ### Selected projects
-- **Sign Language VR:** team VR app that teaches the 28 Arabic sign language letters with videos, hand tracking and quizzes
+- **[Sign Language VR](https://www.youtube.com/watch?v=vt2t8azoLQU):** team VR app that teaches the 28 Arabic sign language letters with videos, hand tracking and quizzes
 - **[Detective](https://www.youtube.com/watch?v=a5riKKVljMg):** team VR investigation game where you question characters by voice and they answer through ChatGPT
 - **[Trickshot](https://www.youtube.com/watch?v=yrW6-NIefNo):** four-level ball game for web, Windows and mobile
 - **[Zombie](https://www.youtube.com/watch?v=mM2DQ0LdwRM):** third-person shooter with chasing enemies and a boss
