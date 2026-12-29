@@ -19,8 +19,15 @@ Web and Odoo developer who also builds VR, AR and games with Unity.
 - **AR image tracking:** Android AR app that recognizes images and shows 3D content and video
 - **Challenge 07:** VR game with hand tracking and start and game-over menus
 
+### Demo videos 🎬
+- [Detective](https://www.youtube.com/watch?v=a5riKKVljMg): VR demo
+- [Food AR](https://www.youtube.com/watch?v=wvSaOKnVSio): AR food demo
+- [Stadium](https://www.youtube.com/watch?v=hh_iatdVztY): 3D stadium scene in Unity
+- [Zombie](https://www.youtube.com/watch?v=mM2DQ0LdwRM): game demo
+- [Rush](https://www.youtube.com/watch?v=DIMJ_nnjNiA): game demo
+
 ### Tools
-`Claude Code` `TypeScript` `PostgreSQL` `Next.js` `React` `C#` `Unity` `XR Interaction Toolkit` `AR Foundation` `OpenXR` `Meta Spark` `Odoo` `Git`
+`ASP.NET Core` `Claude Code` `TypeScript` `PostgreSQL` `Next.js` `React` `C#` `Unity` `XR Interaction Toolkit` `AR Foundation` `OpenXR` `Meta Spark` `Odoo` `Git`
 
 ### Background
 - Bayan Academy: websites, Odoo and learning platform
