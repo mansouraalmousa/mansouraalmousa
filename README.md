@@ -13,17 +13,17 @@ Web and Odoo developer who also builds VR, AR and games with Unity.
 - **[Bayan Space](https://space.btech.sa/):** booking website for renting a private office in Riyadh by the hour, day or month. I am the main contributor.
 
 ### Selected projects
-- **Sign Language VR:** team project using hand tracking and hand poses for Arabic sign language letters
+- **Sign Language VR:** team VR app that teaches the 28 Arabic sign language letters with videos, hand tracking and quizzes
+- **[Detective](https://www.youtube.com/watch?v=a5riKKVljMg):** team VR investigation game where you question characters by voice and they answer through ChatGPT
+- **[Trickshot](https://www.youtube.com/watch?v=yrW6-NIefNo):** four-level ball game for web, Windows and mobile
+- **[Zombie](https://www.youtube.com/watch?v=mM2DQ0LdwRM):** third-person shooter with chasing enemies and a boss
+- **Ihram Guide:** Arabic educational tour of the ihram steps, for web and Android
 - **Legendary:** VR team project for Oculus headsets with hand tracking
-- **Mobile VR prototype:** phone-based VR with head tracking, stereo view and teleporting
 - **AR image tracking:** Android AR app that recognizes images and shows 3D content and video
-- **Challenge 07:** VR game with hand tracking and start and game-over menus
 
 ### Demo videos 🎬
-- [Detective](https://www.youtube.com/watch?v=a5riKKVljMg): VR demo
 - [Food AR](https://www.youtube.com/watch?v=wvSaOKnVSio): AR food demo
 - [Stadium](https://www.youtube.com/watch?v=hh_iatdVztY): 3D stadium scene in Unity
-- [Zombie](https://www.youtube.com/watch?v=mM2DQ0LdwRM): game demo
 - [Rush](https://www.youtube.com/watch?v=DIMJ_nnjNiA): game demo
 
 ### Tools
