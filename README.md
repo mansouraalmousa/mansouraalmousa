@@ -20,7 +20,7 @@ Web and Odoo developer who also builds VR, AR and games with Unity.
 - **Challenge 07:** VR game with hand tracking and start and game-over menus
 
 ### Tools
-`Next.js` `React` `C#` `Unity` `XR Interaction Toolkit` `AR Foundation` `OpenXR` `Meta Spark` `Odoo` `Git`
+`Claude Code` `TypeScript` `PostgreSQL` `Next.js` `React` `C#` `Unity` `XR Interaction Toolkit` `AR Foundation` `OpenXR` `Meta Spark` `Odoo` `Git`
 
 ### Background
 - Bayan Academy: websites, Odoo and learning platform
