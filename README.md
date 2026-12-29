@@ -10,7 +10,7 @@ Web and Odoo developer who also builds VR, AR and games with Unity.
 
 ### Work at Bayan Academy
 - **[Bayan Academy](https://bfuture.edu.sa):** online store for professional courses in AI, data, governance and digital technologies. I build and improve its pages.
-- **Bayan Space:** website for renting offices. I am the main contributor.
+- **[Bayan Space](https://space.btech.sa/):** booking website for renting a private office in Riyadh by the hour, day or month. I am the main contributor.
 
 ### Selected projects
 - **Sign Language VR:** team project using hand tracking and hand poses for Arabic sign language letters
