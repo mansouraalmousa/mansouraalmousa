@@ -8,6 +8,10 @@ Web and Odoo developer who also builds VR, AR and games with Unity.
 - 🎓 Support and fix issues in the learning platform
 - 🥽 Build VR, AR and game projects in Unity
 
+### Work at Bayan Academy
+- **[Bayan Academy](https://bfuture.edu.sa):** online store for professional courses in AI, data, governance and digital technologies. I build and improve its pages.
+- **Bayan Space:** website for renting offices. I am the main contributor.
+
 ### Selected projects
 - **Sign Language VR:** team project using hand tracking and hand poses for Arabic sign language letters
 - **Legendary:** VR team project for Oculus headsets with hand tracking
@@ -16,7 +20,7 @@ Web and Odoo developer who also builds VR, AR and games with Unity.
 - **Challenge 07:** VR game with hand tracking and start and game-over menus
 
 ### Tools
-`C#` `Unity` `XR Interaction Toolkit` `AR Foundation` `OpenXR` `Meta Spark` `Odoo` `Git`
+`Next.js` `React` `C#` `Unity` `XR Interaction Toolkit` `AR Foundation` `OpenXR` `Meta Spark` `Odoo` `Git`
 
 ### Background
 - Bayan Academy: websites, Odoo and learning platform
