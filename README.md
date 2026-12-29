@@ -15,7 +15,7 @@ Web and Odoo developer who also builds VR, AR and games with Unity.
 ### Selected projects
 - **[Sign Language VR](https://www.youtube.com/watch?v=vt2t8azoLQU):** team VR app for Arabic sign language, controlled with your own hands. Learn the 28 letters by copying each sign and passing word challenges, or use instant translation to turn signed letters into text.
 - **[Detective](https://www.youtube.com/watch?v=a5riKKVljMg):** team VR investigation game where you question characters by voice and they answer through ChatGPT
-- **Trickshot:** five-level tunnel game built with Unity, with original music. **[▶ Play in browser](https://mansouraalmousa.github.io/trickshot/)** · [Video](https://www.youtube.com/watch?v=yrW6-NIefNo)
+- **Trickshot:** five-level tunnel game built with Unity, with original music. **[▶ Play in browser](https://mansouraalmousa.github.io/trickshot/)** · [Video](https://www.youtube.com/watch?v=EqwaPXcaY3M)
 - **[Zombie](https://www.youtube.com/watch?v=mM2DQ0LdwRM):** third-person shooter with chasing enemies and a boss
 - **Ihram Guide:** Arabic educational tour of the ihram steps, for web and Android
 - **Legendary:** VR team project for Oculus headsets with hand tracking
